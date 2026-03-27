@@ -1,0 +1,287 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 1px solid #ddd;
+}
+
+/* Mega menu wrapper */
+.mega-wrapper {
+  position: static;
+}
+
+/* Mega menu */
+.mega-menu {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  width: 100%;
+  background: #fff;
+  padding: 30px 0;
+  border-top: 1px solid #ddd;
+  display: none;
+  z-index: 999;
+}
+
+/* Show on hover WITHOUT gap */
+.mega-wrapper:hover .mega-menu {
+  display: block;
+}
+
+/* Inner container aligned with navbar */
+.mega-inner {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Column spacing */
+.mega-menu .col {
+  padding: 0 20px;
+}
+
+/* Text */
+.mega-menu h6 {
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.mega-menu a {
+  display: block;
+  font-size: 14px;
+  color: #333;
+  text-decoration: none;
+  margin-bottom: 6px;
+}
+
+.mega-menu a:hover {
+  color: green;
+}
+
+/* REMOVE hover gap issue */
+.nav-item {
+  padding-bottom: 10px;
+}
+/* Buttons */
+    .btn-login {
+      border: 1px solid green;
+      color: white;
+      background: green;
+    }
+
+    .btn-signup {
+      background: green;
+      color: white;
+    }
+    .logo-img {
+  height: 50px;   /* adjust as needed */
+  width: auto;
+}
+
+/* Optional: better alignment */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+/* Search */
+    .search-box {
+      width: 300px;
+      border-radius: 20px;
+      padding-left: 35px;
+    }
+
+    .search-icon {
+      position: absolute;
+      top: 8px;
+      left: 10px;
+      color: gray;
+    }
+.footer-section {
+  background: #1f7a3f; /* green color */
+}
+
+.footer-section a {
+  text-decoration: none;
+  color: #e0e0e0;
+  font-size: 14px;
+}
+
+.footer-section a:hover {
+  color: #ffffff;
+}    
+
+/* remove any default spacing */
+.hero-wrapper {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* image full width */
+.hero-wrapper img {
+  width: 100%;
+  height: 400px;   /* adjust */
+  object-fit: cover;
+  display: block;
+}
+
+.career-img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #3b82b6; /* fallback */
+}
+
+
+
+
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.career-card {
+  width: 220px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin-right: 20px;
+}
+
+.card-img-top {
+  background: #3b82b6;
+  height: 130px;
+  border-radius: 12px;
+}
+
+/* LEARNER CARDS */
+.course-card {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.course-card img {
+  height: 150px;
+  object-fit: cover;
+}
+
+/* SEARCH */
+.search-box {
+  border-radius: 30px;
+  padding: 12px 20px;
+  border: 1px solid #ccc;
+  width: 60%;
+}
+
+/* TAGS */
+.tag {
+  background: green;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin: 5px;
+  display: inline-block;
+}
+
+.promo {
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  padding: 25px 30px;
+  background: #fff;
+}
+
+/* FIXED IMAGE ALIGNMENT */
+.promo-img {
+  height: 120px;
+  object-fit: contain;
+}
+
+.scroll-wrapper {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+}
+
+/* 👇 THIS FIXES COLLAPSE */
+.scroll-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+/* 👇 GIVE HEIGHT TO CARDS */
+.career-card {
+  min-width: 220px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin-right: 20px;
+  background: #fff;
+}
+
+/* 👇 VERY IMPORTANT */
+.career-section {
+  min-height: 250px;   /* prevents collapse */
+}
+
+/* SECTION TITLE */
+.section-title {
+  text-align: center;
+  margin: 40px 0;
+}
+
+/* PRICING CARD */
+.plan-card {
+  background: #0d6efd;
+  color: white;
+  padding: 25px;
+  border-radius: 5px;
+  height: 100%;
+}
+
+.plan-card.light {
+  background: #1e73be;
+}
+
+.plan-card h6 {
+  font-weight: bold;
+}
+
+.plan-card hr {
+  border-color: rgba(255,255,255,0.3);
+}
+
+/* BUTTON */
+.plan-btn {
+  background: #28a745;
+  color: white;
+  border-radius: 20px;
+  padding: 6px 20px;
+}
+
+/* TESTIMONIAL SECTION */
+.testimonial {
+  background: #2ecc71;
+  padding: 30px 20px;
+  margin-top: 40px;
+}
+
+.test-card {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  height: 100%;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: green;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}

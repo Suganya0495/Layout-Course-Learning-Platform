@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Courses Mega Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/Contact.css">
+  </head>
+<body>
+<nav class="navbar navbar-expand-lg bg-white px-3 position-relative">
+  <div class="container-fluid">
+<a class="navbar-brand" href="#">
+  <img src="images/Logo.png" alt="Logo" class="logo-img">
+</a>
+<!-- Search bar (RIGHT ALIGNED PERFECTLY) -->
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search products..." >
+        </form>
+<!-- Toggle -->
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      ☰
+    </button>
+<!-- Menu -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+<li class="nav-item">
+          <a class="nav-link" href="Home.html">Home</a>
+        </li>
+<li class="nav-item mega-wrapper">
+  <a class="nav-link text-primary" href="Courses.html">Courses</a>
+<div class="mega-menu shadow-sm">
+    <div class="mega-inner">
+      <div class="row">
+ <div class="col">
+          <h6>Explore Roles</h6>
+          <a href="#">Data Analyst</a>
+          <a href="#">Project Manager</a>
+          <a href="#">Cyber Security Analyst</a>
+          <a href="#">Data Scientist</a>
+          <a href="#">UI/UX Designer</a>
+        </div>
+<div class="col">
+          <h6>Explore Categories</h6>
+          <a href="#">Business</a>
+          <a href="#">Data Science</a>
+          <a href="#">IT</a>
+          <a href="#">Engineering</a>
+        </div>
+<div class="col">
+          <h6>Professional Certificate</h6>
+          <a href="#">Business</a>
+          <a href="#">Computer Science</a>
+          <a href="#">Data Science</a>
+<h6 class="mt-3">Careers</h6>
+          <a href="#">Full Stack Dev</a>
+          <a href="#">Cloud Engineer</a>
+        </div>
+<div class="col">
+          <h6>Trending Skills</h6>
+          <a href="#">Python</a>
+          <a href="#">AI</a>
+          <a href="#">Machine Learning</a>
+          <a href="#">SQL</a>
+        </div>
+<div class="col">
+          <h6>Subjects</h6>
+          <a href="#">Cloud</a>
+          <a href="#">Cybersecurity</a>
+          <a href="#">DevOps</a>
+          <a href="#">Game Dev</a>
+        </div></div></div></div></li>
+        <li class="nav-item">
+          <a class="nav-link" href="Live.html">Live Learning</a>
+        </li>
+<li class="nav-item">
+          <a class="nav-link" href="Plans.html">Plans & Pricing</a>
+        </li>
+<li class="nav-item">
+          <a class="nav-link" href="About.html">About</a>
+        </li>
+<li class="nav-item">
+          <a class="nav-link " href="Contact.html">Contact</a>
+        </li>
+<li class="nav-item ms-2">
+  <button class="btn btn-login btn-sm"
+          data-bs-toggle="modal"
+          data-bs-target="#loginModal">
+    Log In
+  </button>
+</li>
+<li class="nav-item ms-2">
+  <button class="btn btn-signup btn-sm"
+          data-bs-toggle="modal"
+          data-bs-target="#signupModal">
+    Sign Up
+  </button></li></ul></div></div>
+</nav>
+<div class="container mt-4">
+<!-- Heading -->
+  <h5>Explore roles</h5>
+  <p>Advance your career with recognized credentials across fields. Choose from 40+ roles.</p>
+<!-- Filters -->
+  <div class="mb-4">
+    <button class="btn btn-primary btn-sm">Beginner</button>
+    <button class="btn btn-outline-primary btn-sm">All</button>
+    <button class="btn btn-outline-secondary btn-sm">Business</button>
+    <button class="btn btn-outline-secondary btn-sm">Sales & Marketing</button>
+    <button class="btn btn-outline-secondary btn-sm">Data Analytics</button>
+    <button class="btn btn-outline-secondary btn-sm">Data Science</button>
+    <button class="btn btn-outline-secondary btn-sm">Healthcare</button>
+  </div>
+<!-- Cards -->
+  <div class="row g-4">
+<!-- Card 1 -->
+    <div class="col-lg-4 col-md-6 d-flex">
+      <div class="card p-3 h-100 w-100">
+        <img src="images/C1.png" class="mx-auto mb-3" width="120">
+        <h6><b>Data Analyst</b></h6>
+        <p>A Data Analyst collects, cleans, and interprets data to provide actionable insights. They use tools like SQL, Excel, and Tableau to analyze datasets and communicate findings to stakeholders.</p>
+        <!-- THIS makes whole card clickable -->
+    <a href="Data.html" class="stretched-link"></a>
+        <p><b>If you like:</b> Analyzing data to find insights, creating reports and visualizations, and working with large datasets</p>
+        <p><b>You’ll be able to:</b></p>
+        <p>₹3,00,000 median salary</p>
+        <p><b>Credentials</b></p>
+        <a href="#">IBM data analyst</a><br>
+        <a href="#">Meta data analyst</a><br>
+        <a href="#">+5 more</a>
+      </div></div>
+<!-- Card 2 -->
+    <div class="col-lg-4 col-md-6 d-flex">
+      <div class="card p-3 h-100 w-100">
+        <img src="images/L5.png" class="mx-auto mb-3" width="120">
+        <h6><b>Project Manager</b></h6>
+        <p>A Project Manager plans, coordinates, and delivers projects on time and within budget. They manage resources, risks, and stakeholder communication.</p>
+<p><b>If you like:</b> Planning and executing projects, managing resources and timelines, and communicating with stakeholders</p>
+        <p><b>You’ll be able to:</b></p>
+        <p>₹5,00,000 median salary</p>
+        <p><b>Credentials</b></p>
+        <a href="#">Google project management</a><br>
+        <a href="#">Microsoft project management</a><br>
+        <a href="#">+5 more</a>
+      </div></div>
+<!-- Card 3 -->
+    <div class="col-lg-4 col-md-6 d-flex">
+      <div class="card p-3 h-100 w-100">
+        <img src="images/L3.png" class="mx-auto mb-3" width="120">
+        <h6><b>Graphic Designer</b></h6>
+        <p>A Graphic Designer creates visual concepts to communicate ideas. They use software tools to design layouts, branding materials, and digital assets.</p>
+<p><b>If you like:</b> Creating visual designs, using design tools like Photoshop, and collaborating with other creative teams</p>
+        <p><b>You’ll be able to:</b></p>
+        <p>₹3,50,000 median salary</p>
+        <p><b>Credentials</b></p>
+        <a href="#">Adobe graphic designer</a><br>
+        <a href="#">Graphic design</a><br>
+        <a href="#">+5 more</a>
+      </div></div>
+<!-- Row 2 -->
+<div class="col-lg-4 col-md-6 d-flex">
+      <div class="card p-3 h-100 w-100">
+        <img src="images/L4.png" class="mx-auto mb-3" width="120">
+        <h6><b>Data Scientist</b></h6>
+        <p>A Data Scientist uses large datasets to uncover insights and solve complex problems. They apply statistical methods, machine learning, and data visualization tools to extract meaningful information.</p>
+<p><b>If you like:</b> Building predictive models, analyzing patterns in data, and solving statistical problems</p>
+        <p><b>You’ll be able to:</b></p>
+        <p>₹7,00,000 median salary</p>
+        <p><b>Credentials</b></p>
+        <a href="#">IBM data science</a><br>
+        <a href="#">Meta data science</a><br>
+        <a href="#">+5 more</a>
+      </div></div>
+<div class="col-lg-4 col-md-6 d-flex">
+      <div class="card p-3 h-100 w-100">
+        <img src="images/L1.png" class="mx-auto mb-3" width="120">
+        <h6><b>Digital Marketing Specialist</b></h6>
+        <p>A Digital Marketing Specialist creates and manages online campaigns to drive engagement and conversions. They optimize SEO, SEM, and social media strategies.</p>
+<p><b>If you like:</b> Creating digital campaigns, analyzing performance data, and engaging with audiences online</p>
+        <p><b>You’ll be able to:</b></p>
+        <p>₹4,50,000 median salary</p>
+        <p><b>Credentials</b></p>
+        <a href="#">Google digital marketing specialist</a><br>
+        <a href="#">IBM digital marketing and growth hacking</a><br>
+        <a href="#">+5 more</a>
+      </div></div>
+<div class="col-lg-4 col-md-6 d-flex">
+      <div class="card p-3 h-100 w-100">
+        <img src="images/L3.png" class="mx-auto mb-3" width="120">
+        <h6><b>Machine Learning Engineer</b></h6>
+        <p>A Machine Learning Engineer builds and deploys models that enable computers to learn from data. They work with large datasets, algorithms, and cloud technologies.</p>
+<p><b>If you like:</b> Developing machine learning models, working with large datasets, and coding in Python or R</p>
+        <p><b>You’ll be able to:</b></p>
+        <p>₹8,50,000 median salary</p>
+        <p><b>Credentials</b></p>
+        <a href="#">Machine learning</a><br>
+        <a href="#">AI and developer</a><br>
+        <a href="#">+5 more</a>
+      </div></div></div>
+<!-- Show More -->
+  <div class="mt-4">
+    <button class="btn btn-success">Show More</button>
+  </div>
+<!-- CTA -->
+  <div class="bg-success text-white text-center p-4 mt-4 rounded">
+    <h6>What brings you to webwave today?</h6>
+    <button class="btn btn-light btn-sm">Start my carrer</button>
+    <button class="btn btn-light btn-sm">Change my carrer</button>
+    <button class="btn btn-light btn-sm">Grow in my current role</button>
+    <button class="btn btn-light btn-sm">Explore topics outside of work</button>
+  </div>
+<!-- Career Resources -->
+  <div class="mt-5">
+    <h6>Career resources</h6>
+<div class="mb-3">
+      <button class="btn btn-primary btn-sm">General</button>
+      <button class="btn btn-outline-secondary btn-sm">Skills</button>
+      <button class="btn btn-outline-secondary btn-sm">Career advice</button>
+      <button class="btn btn-outline-secondary btn-sm">Career path planning</button>
+    </div>
+<div class="row g-3">
+ <div class="col-lg-3 col-md-6 d-flex">
+        <div class="card p-3 h-100 w-100" style="background-color:green;color:white">
+          <h6>What Does a Data Analyst Do? Your 2025 Career Guide</h6>
+          <p>A data analyst gathers, cleans, and transforms raw data into meaningful insights to support business decisions.</p>
+          <p>May 3, 2025</p>
+        </div></div>
+<div class="col-lg-3 col-md-6 d-flex">
+        <div class="card p-3 h-100 w-100" style="background-color:green;color:white">
+          <h6>What Is a Project Manager? A Career Guide</h6>
+          <p>Discover the key skills, salary expectations, and certifications needed for project management careers.</p>
+          <p>May 3, 2025</p>
+        </div></div>
+<div class="col-lg-3 col-md-6 d-flex">
+        <div class="card p-3 h-100 w-100" style="background-color:green;color:white">
+          <h6>What Does a Web Developer Do?</h6>
+          <p>Learn more about web developers, including job responsibilities, required skills, and demand in today’s tech world.</p>
+          <p>May 3, 2025</p>
+        </div></div>
+<div class="col-lg-3 col-md-6 d-flex">
+        <div class="card p-3 h-100 w-100" style="background-color:green;color:white">
+          <h6>What Does a UX Designer Do?</h6>
+          <p>Learn what user experience (UX) designers do, the essential skills required, and the role of UX in digital product design.</p>
+          <p>May 3, 2025</p>
+        </div></div></div><button class="btn btn-primary mt-3">Show More</button>
+</div></div><br><br>
+<!-- FOOTER -->
+<div class="footer-section text-white">
+  <div class="container py-5">
+<div class="row">
+<!-- COLUMN 1 -->
+      <div class="col-md-2 col-6 mb-4">
+        <h6 class="fw-bold">About</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Contact us</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Investors</a></li>
+        </ul>
+      </div>
+<!-- COLUMN 2 -->
+      <div class="col-md-3 col-6 mb-4">
+        <h6 class="fw-bold">In-Demand careers</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Data Scientist</a></li>
+          <li><a href="#">Full Stack Web Developer</a></li>
+          <li><a href="#">Cloud Engineer</a></li>
+          <li><a href="#">Project Manager</a></li>
+          <li><a href="#">Game Developer</a></li>
+          <li><a href="#">See all Career Accelerators</a></li>
+        </ul></div>
+<!-- COLUMN 3 -->
+      <div class="col-md-3 col-6 mb-4">
+        <h6 class="fw-bold">Subjects</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">AI</a></li>
+          <li><a href="#">Cloud computing</a></li>
+          <li><a href="#">Data science</a></li>
+          <li><a href="#">Cybersecurity</a></li>
+          <li><a href="#">DevOps</a></li>
+          <li><a href="#">Web development</a></li>
+        </ul></div>
+<!-- COLUMN 4 -->
+      <div class="col-md-2 col-6 mb-4">
+        <h6 class="fw-bold">Discover Webwave</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Tech new webwave</a></li>
+          <li><a href="#">Teach on webwave</a></li>
+          <li><a href="#">Plans and Pricing</a></li>
+          <li><a href="#">Affiliate</a></li>
+          <li><a href="#">Help and Support</a></li>
+        </ul></div>
+        <!-- COLUMN 5 -->
+      <div class="col-md-2 col-6 mb-4">
+        <h6 class="fw-bold">Legal & Accessibility</h6>
+        <ul class="list-unstyled">
+          <li><a href="#">Accessibility statement</a></li>
+          <li><a href="#">Privacy policy</a></li>
+          <li><a href="#">Sitemap</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul></div></div></div></div>
+<!-- LOGIN MODAL -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content p-0 overflow-hidden">
+      <div class="row g-0">
+<div class="col-md-6 bg-info d-flex align-items-center justify-content-center">
+          <img src="images/Login.png" class="img-fluid p-4">
+        </div>
+<div class="col-md-6 p-4 bg-primary text-white position-relative">
+<button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3"
+            data-bs-dismiss="modal"></button>
+<h5 class="text-center mb-4">Log in to continue your learning journey</h5>
+<input type="email" class="form-control mb-3" placeholder="Email">
+<button class="btn btn-success w-100 mb-3">Continue With Mail</button>
+<p class="text-center">Other Log in Options</p>
+<div class="text-center mb-3">
+            <button class="btn btn-light me-2">G</button>
+            <button class="btn btn-light">f</button>
+          </div>
+<p class="text-center">
+            Don't have an account?
+            <a href="#" data-bs-toggle="modal" data-bs-target="#signupModal" data-bs-dismiss="modal">
+              Sign Up
+            </a></p></div></div></div></div></div>
+<!-- SIGNUP MODAL -->
+<div class="modal fade" id="signupModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content p-0 overflow-hidden">
+      <div class="row g-0">
+<div class="col-md-6 bg-info d-flex align-items-center justify-content-center">
+          <img src="images/Login.png" class="img-fluid p-4">
+        </div>
+<div class="col-md-6 p-4 bg-primary text-white position-relative">
+<button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3"
+            data-bs-dismiss="modal"></button>
+<h5 class="text-center mb-4">Sign in to continue your learning journey</h5>
+<input type="text" class="form-control mb-3" placeholder="First Name">
+          <input type="text" class="form-control mb-3" placeholder="Last Name">
+          <input type="email" class="form-control mb-3" placeholder="Email">
+<button class="btn btn-success w-100 mb-3">Sign In</button>
+<p class="text-center">
+            Already have an account?
+            <a href="#" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">
+              Log In
+            </a>
+          </p></div></div></div> </div></div>        
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
